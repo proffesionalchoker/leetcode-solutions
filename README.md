@@ -8,6 +8,7 @@ My accepted LeetCode solutions (C++ / Python) — auto-synced.
 | ------- | ------- |
 | [0066-plus-one](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0066-plus-one/) | Easy |
 | [0268-missing-number](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
+| [0504-base-7](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0504-base-7/) | Easy |
 | [0509-fibonacci-number](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [2469-convert-the-temperature](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/2469-convert-the-temperature/) | Easy |
 ## Array
@@ -60,4 +61,8 @@ My accepted LeetCode solutions (C++ / Python) — auto-synced.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0509-fibonacci-number](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0509-fibonacci-number/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0504-base-7](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0504-base-7/) | Easy |
 <!---LeetCode Topics End-->

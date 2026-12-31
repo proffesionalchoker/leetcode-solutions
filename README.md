@@ -8,6 +8,7 @@ My accepted LeetCode solutions (C++ / Python) — auto-synced.
 | ------- | ------- |
 | [0066-plus-one](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0066-plus-one/) | Easy |
 | [0268-missing-number](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
+| [0509-fibonacci-number](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [2469-convert-the-temperature](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/2469-convert-the-temperature/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -47,4 +48,16 @@ My accepted LeetCode solutions (C++ / Python) — auto-synced.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
+## Dynamic Programming
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0509-fibonacci-number/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0509-fibonacci-number/) | Easy |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->

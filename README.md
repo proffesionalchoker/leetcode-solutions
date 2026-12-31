@@ -11,6 +11,7 @@ My accepted LeetCode solutions (C++ / Python) — auto-synced.
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0088-merge-sorted-array](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0136-single-number](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0136-single-number/) | Easy |
 | [0268-missing-number](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0303-range-sum-query-immutable/) | Easy |
@@ -30,6 +31,7 @@ My accepted LeetCode solutions (C++ / Python) — auto-synced.
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0088-merge-sorted-array](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0268-missing-number](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
 ## Design
 | Problem Name | Difficulty |
@@ -39,4 +41,8 @@ My accepted LeetCode solutions (C++ / Python) — auto-synced.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0303-range-sum-query-immutable](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0303-range-sum-query-immutable/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0088-merge-sorted-array](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 <!---LeetCode Topics End-->

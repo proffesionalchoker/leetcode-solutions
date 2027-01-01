@@ -23,10 +23,12 @@ My accepted LeetCode solutions (C++ / Python) — auto-synced.
 | [0283-move-zeroes](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0724-find-pivot-index](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0724-find-pivot-index/) | Easy |
+| [1748-sum-of-unique-elements](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/1748-sum-of-unique-elements/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0268-missing-number/) | Easy |
+| [1748-sum-of-unique-elements](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/1748-sum-of-unique-elements/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -74,4 +76,8 @@ My accepted LeetCode solutions (C++ / Python) — auto-synced.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0504-base-7](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0504-base-7/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1748-sum-of-unique-elements](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/1748-sum-of-unique-elements/) | Easy |
 <!---LeetCode Topics End-->

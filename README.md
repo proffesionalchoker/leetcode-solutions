@@ -12,6 +12,7 @@ My accepted LeetCode solutions (C++ / Python) — auto-synced.
 | [0367-valid-perfect-square](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0367-valid-perfect-square/) | Easy |
 | [0504-base-7](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0504-base-7/) | Easy |
 | [0509-fibonacci-number](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0509-fibonacci-number/) | Easy |
+| [2396-strictly-palindromic-number](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2469-convert-the-temperature](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/2469-convert-the-temperature/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 ## Array
@@ -61,6 +62,7 @@ My accepted LeetCode solutions (C++ / Python) — auto-synced.
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0283-move-zeroes](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
+| [2396-strictly-palindromic-number](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/2396-strictly-palindromic-number/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -82,4 +84,8 @@ My accepted LeetCode solutions (C++ / Python) — auto-synced.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1748-sum-of-unique-elements](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/1748-sum-of-unique-elements/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2396-strictly-palindromic-number](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/2396-strictly-palindromic-number/) | Medium |
 <!---LeetCode Topics End-->

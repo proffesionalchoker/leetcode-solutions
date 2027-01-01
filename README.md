@@ -13,6 +13,7 @@ My accepted LeetCode solutions (C++ / Python) — auto-synced.
 | [0504-base-7](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0504-base-7/) | Easy |
 | [0509-fibonacci-number](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0509-fibonacci-number/) | Easy |
 | [2469-convert-the-temperature](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/2469-convert-the-temperature/) | Easy |
+| [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -24,6 +25,7 @@ My accepted LeetCode solutions (C++ / Python) — auto-synced.
 | [0303-range-sum-query-immutable](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0724-find-pivot-index](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/0724-find-pivot-index/) | Easy |
 | [1748-sum-of-unique-elements](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/1748-sum-of-unique-elements/) | Easy |
+| [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/proffesionalchoker/leetcode-solutions/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
